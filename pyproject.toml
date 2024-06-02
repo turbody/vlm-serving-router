@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vlm-serving-router"
+version = "0.1.0"
+description = "A lightweight OpenAI-compatible routing layer for multimodal model endpoints."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Turbo Du Yue" }
+]
+license = { text = "MIT" }
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn>=0.30.0",
+  "httpx>=0.28.0",
+  "PyYAML>=6.0.1"
+]
+
+[project.scripts]
+vrouter = "vrouter.server:cli"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
