@@ -1,0 +1,16 @@
+endpoints:
+  - name: "qwen-vl-a"
+    base_url: "https://example-a.com"
+    api_key: "replace_me"
+    weight: 3
+    timeout_seconds: 60
+    max_failures: 2
+    cooldown_seconds: 20
+
+  - name: "qwen-vl-b"
+    base_url: "https://example-b.com"
+    api_key: "replace_me"
+    weight: 1
+    timeout_seconds: 60
+    max_failures: 2
+    cooldown_seconds: 20
